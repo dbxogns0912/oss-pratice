@@ -27,7 +27,7 @@ X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_
 print("데이터 분할 완료 (Train: 80%, Test: 20%)")
 
 # 3. 머신러닝 모델 학습 (랜덤 포레스트 분류기 사용)
-model = RandomForestClassifier(n_estimators=100, random_state=42)
+model = RandomForestClassifier(n_estimators=150, random_state=42)
 model.fit(X_train, y_train)
 print("모델 학습 완료!")
 
